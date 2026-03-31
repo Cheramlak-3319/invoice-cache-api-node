@@ -1,0 +1,20 @@
+{
+  "name": "invoice-cache-api-node",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.14.0",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "redis": "^5.11.0"
+  }
+}
